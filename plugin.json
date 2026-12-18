@@ -1,0 +1,17 @@
+{
+  "name": "web-micro-animations-motion",
+  "displayName": "60fps UI Micro-Interactions and Reduced-Motion Transitions (Vi tương tác UI 60fps và Chuyển động Hỗ trợ Reduced-Motion)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-micro-animations-motion",
+  "homepage": "https://github.com/vbc-official",
+  "description": "60fps UI Micro-Interactions and Reduced-Motion Transitions | Vi tương tác UI 60fps và Chuyển động Hỗ trợ Reduced-Motion - Tạo hiệu ứng chuyển cảnh UI và vi tương tác mượt mà 60fps bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-micro-animations-motion (Vi tương tác UI 60fps và Chuyển động Hỗ trợ Reduced-Motion) to my current task",
+    "Validate inputs and checklist for web-micro-animations-motion"
+  ]
+}
